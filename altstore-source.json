@@ -1,0 +1,39 @@
+{
+  "name": "My App",
+  "identifier": "com.atrain.trainertracker.source",
+  "subtitle": "Тренування, дохід, календар",
+  "description": "Особистий застосунок тренера: клієнти, розклад, дохід, синхронізація з календарем iPhone.",
+  "iconURL": "https://raw.githubusercontent.com/atraiin/trainer-tracker-releases/main/icon.png",
+  "tintColor": "#539BF5",
+  "headerURL": "",
+  "website": "https://github.com/atraiin/trainer-tracker-releases",
+  "apps": [
+    {
+      "name": "My App",
+      "bundleIdentifier": "com.atrain.trainertracker",
+      "developerName": "atraiin",
+      "subtitle": "Тренування, дохід, календар",
+      "localizedDescription": "Особистий застосунок тренера: клієнти, розклад, дохід, синхронізація з календарем iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/atraiin/trainer-tracker-releases/main/icon.png",
+      "tintColor": "#539BF5",
+      "category": "public.app-category.business",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "7",
+          "date": "2026-12-27T17:29:21Z",
+          "localizedDescription": "Темна кольорова тема, свайп-гортання календаря, імпорт з календаря iPhone, візуальний Дохід (кільце рівня, тижні, порівняння), нова іконка. Потребує підпису вашим сертифікатом через FlareStore.",
+          "downloadURL": "https://github.com/atraiin/trainer-tracker-releases/releases/latest/download/TrainerTracker.ipa",
+          "size": 1224032
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "Застосунок переносить ваші тренування в окремий календар «Тренер»."
+        }
+      }
+    }
+  ]
+}

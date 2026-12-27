@@ -12,7 +12,7 @@ Only build artifacts and update metadata live here — no source code, no person
 |---|---|---|---|---|
 | 0.7.1 | 8 | [TrainerTracker-0.7.1-unsigned.ipa](https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.7.1/TrainerTracker-0.7.1-unsigned.ipa) | 1 252 752 | `ad868d03b11c54d81381eaebd52ab229aa14e6ea2d40c83904fabbd96596b6d7` |
 | 0.7.0 | 7 | [TrainerTracker-0.7.0-unsigned.ipa](https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.7.0/TrainerTracker-0.7.0-unsigned.ipa) | 1 224 032 | `4f1b5eb69e14b102f3504983c6b17450ff2ebdd007fa9b274b0895d5c6c861f2` |
-| 0.6.0 | 6 | [TrainerTracker-0.6.0-unsigned.ipa](https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.6.0/TrainerTracker-0.6.0-unsigned.ipa) | 990 766 | `47c4487827d5be4597007c157189a1d1464c4` |
+| 0.6.0 | 6 | [TrainerTracker-0.6.0-unsigned.ipa](https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.6.0/TrainerTracker-0.6.0-unsigned.ipa) | 990 766 | `47c4487827d5be4597007c157189a11452c7dbb4e67f9779b041cb1d9589c8fc` |
 
 Every link above always points to that exact version's `.ipa` (it does not change when a newer release is published).
 The AltStore source `altstore-source.json` lists the same versions, newest first; older versions can be installed from it too.

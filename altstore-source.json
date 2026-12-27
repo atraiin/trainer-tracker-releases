@@ -20,12 +20,31 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.7.1",
+          "buildVersion": "8",
+          "date": "2026-12-28T00:57:00Z",
+          "localizedDescription": "Швидкодія й виправлення: календар більше не застрягає між сторінками, сьогодні й вибраний день розрізняються, видалені повтори не відтворюються, автоматична резервна копія перед оновленням. Потребує підпису вашим сертифікатом через FlareStore. Дані сумісні з 0.7.0 і 0.6.0.",
+          "downloadURL": "https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.7.1/TrainerTracker-0.7.1-unsigned.ipa",
+          "size": 1252752,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.7.0",
           "buildVersion": "7",
           "date": "2026-12-27T17:29:21Z",
-          "localizedDescription": "Темна кольорова тема, свайп-гортання календаря, імпорт з календаря iPhone, візуальний Дохід (кільце рівня, тижні, порівняння), нова іконка. Потребує підпису вашим сертифікатом через FlareStore.",
-          "downloadURL": "https://github.com/atraiin/trainer-tracker-releases/releases/latest/download/TrainerTracker.ipa",
-          "size": 1224032
+          "localizedDescription": "Темна кольорова тема, свайп-гортання календаря, імпорт з календаря iPhone, візуальний Дохід (кільце рівня, тижні, порівняння), нова іконка. Потребує підпису вашим сертифікатом через FlareStore. Постійне посилання: .../releases/download/v0.7.0/TrainerTracker-0.7.0-unsigned.ipa",
+          "downloadURL": "https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.7.0/TrainerTracker-0.7.0-unsigned.ipa",
+          "size": 1224032,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.6.0",
+          "buildVersion": "6",
+          "date": "2026-12-27T16:00:00Z",
+          "localizedDescription": "Календар iPhone (події «Тренер»), локальні резервні копії, експорт JSON/CSV. Потребує підпису вашим сертифікатом через FlareStore.",
+          "downloadURL": "https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.6.0/TrainerTracker-0.6.0-unsigned.ipa",
+          "size": 990766,
+          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {

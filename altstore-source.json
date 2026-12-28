@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.3",
+          "buildVersion": "14",
+          "date": "2026-12-28T20:33:38Z",
+          "localizedDescription": "Окремі картки з невеликими відступами у списку дня; довге натискання копіює «Ім'я 30хв» (30 хв) або лише ім'я (45 хв) і більше не відкриває картку. Потребує підпису вашим сертифікатом через FlareStore.",
+          "downloadURL": "https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.9.3/TrainerTracker-0.9.3-unsigned.ipa",
+          "size": 1717172,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.2",
           "buildVersion": "13",
           "date": "2026-12-28T20:15:39Z",

@@ -30,3 +30,5 @@ The AltStore source `altstore-source.json` lists the same versions, newest first
 - v0.9.1: https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.9.1/TrainerTracker-0.9.1-unsigned.ipa (sha256 `e8b712254dd9640494e934b11f6ce760ab890466d10a0db63dbe08e56a6c8036`)
 
 - v0.9.2: https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.9.2/TrainerTracker-0.9.2-unsigned.ipa (sha256 `f2a6f34c1381f7ba4e7930aabb8b68bb5c034a3a84ef5e7850461ec47896edeb`)
+
+- v0.9.3: https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.9.3/TrainerTracker-0.9.3-unsigned.ipa (sha256 `87e8a86f0ae97607c7a6b1ec26050da8a7c58c25786bdcc86ebb026151a3fcb7`)

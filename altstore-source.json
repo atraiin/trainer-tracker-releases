@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.2",
+          "buildVersion": "13",
+          "date": "2026-12-28T20:15:39Z",
+          "localizedDescription": "Компактніший календар і зручніший список тренувань під ним; попередження про перетин без повторів; панель вкладок більше не перекриває останні рядки «Налаштувань» (версія застосунку). Потребує підпису вашим сертифікатом через FlareStore.",
+          "downloadURL": "https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.9.2/TrainerTracker-0.9.2-unsigned.ipa",
+          "size": 1721809,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.1",
           "buildVersion": "12",
           "date": "2026-12-28T19:10:01Z",

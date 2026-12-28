@@ -24,3 +24,5 @@ The AltStore source `altstore-source.json` lists the same versions, newest first
 - Before opening a database written by an earlier version, 0.7.1+ makes an automatic backup (`Documents/Backups/trainer-auto-backup-before-*.db`) and shows a note in the app.
 - Older builds cannot read databases written after the schema changes in a later version (if the schema changes). The `altstore-source.json` entry and the release notes state when a release is not compatible with older builds.
 
+
+- v0.8.1: https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.8.1/TrainerTracker-0.8.1-unsigned.ipa (sha256 `8a43584b311f020330ee0d9a5eb2c63c8efde267135d16b90deb172489c0fe59`)

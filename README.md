@@ -22,3 +22,5 @@ The AltStore source `altstore-source.json` lists the same versions, newest first
 - 0.6.0 → 0.7.0 → 0.7.1: the database schema (SwiftData model layout) is unchanged. Data written by any of these versions opens in the others.
 - Before opening a database written by an earlier version, 0.7.1 makes an automatic backup (`Documents/Backups/trainer-auto-backup-before-*.db`) and shows a note in the app.
 - Older builds cannot read databases written after the schema changes in a later version (0.8.0+ if the schema changes). The `altstore-source.json` entry and the release notes state when a release is not compatible with older builds.
+
+- v0.8.0: https://github.com/atraiin/trainer-tracker-releases/releases/download/v0.8.0/TrainerTracker-0.8.0-unsigned.ipa (sha256 `283b48f5402a04e7c1db2533d1a4299811fad2c839ce4e877e20a52f8f4ad59e`)
